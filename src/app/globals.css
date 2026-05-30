@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --pf-bg: #ffffff;
+  --pf-fg: #000000;
+  --pf-muted: #666666;
+  --pf-border: #000000;
+  --pf-accent: #1a1a1a;
+  --pf-surface: #f5f5f5;
+}
+
+@theme inline {
+  --color-pf-bg: var(--pf-bg);
+  --color-pf-fg: var(--pf-fg);
+  --color-pf-muted: var(--pf-muted);
+  --color-pf-border: var(--pf-border);
+  --color-pf-accent: var(--pf-accent);
+  --color-pf-surface: var(--pf-surface);
+  --font-mono: var(--font-ibm-plex-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--pf-bg);
+  color: var(--pf-fg);
+  font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+
+/* Brutalist: no rounded corners by default */
+input,
+button,
+select,
+textarea {
+  border-radius: 0 !important;
+}
+
+:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.pf-border {
+  border: 2px solid var(--pf-border);
+}
+
+.pf-btn {
+  border: 2px solid #000;
+  background: #fff;
+  color: #000;
+  padding: 0.5rem 1rem;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pf-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+.pf-btn-active {
+  background: #000;
+  color: #fff;
+}
+
+.pf-chip {
+  border: 1px solid #000;
+  padding: 0.15rem 0.4rem;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.pf-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.pf-scrollbar::-webkit-scrollbar-thumb {
+  background: #000;
+}
